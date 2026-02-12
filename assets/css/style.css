@@ -1,0 +1,143 @@
+/* =============================
+   LAYOUT UTAMA DENGAN SIDEBAR
+   ============================= */
+.app-layout {
+  min-height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 260px;
+  background: linear-gradient(180deg,#b71c1c,#d62828,#e63946);
+  color: #fff;
+  padding: 18px 16px;
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  box-shadow: 4px 0 18px rgba(0,0,0,.18);
+  z-index: 100;
+}
+
+/* logo bulat kecil */
+.sidebar-logo {
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
+  background: rgba(255,255,255,.18);
+  color: #fff;
+  font-size: 18px;
+}
+
+/* judul */
+.sidebar-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: .04em;
+}
+
+.sidebar-subtitle {
+  font-size: .78rem;
+  opacity: .9;
+}
+
+/* label "Admin" */
+.sidebar-section-label {
+  font-size: .72rem;
+  text-transform: uppercase;
+  letter-spacing: .14em;
+  color: rgba(255,255,255,.75);
+  padding: 0 4px;
+}
+
+/* link menu */
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+  padding: .55rem .75rem;
+  border-radius: .75rem;
+  font-size: .9rem;
+  color: #ffe4e6;
+  text-decoration: none;
+  margin-top: 2px;
+  transition: background .18s ease, color .18s ease, transform .12s ease;
+}
+
+.sidebar-link i {
+  width: 18px;
+  text-align: center;
+  font-size: 1rem;
+}
+
+/* hover */
+.sidebar-link:hover {
+  background: rgba(255,255,255,.18);
+  color: #fff;
+  transform: translateX(2px);
+}
+
+/* aktif */
+.sidebar-link.active {
+  background: #ffffff;
+  color: #b71c1c;
+  font-weight: 600;
+}
+
+/* footer sidebar (user + logout) */
+.sidebar-footer {
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255,255,255,.25);
+}
+
+.sidebar-user {
+  color: rgba(255,255,255,.85);
+}
+
+.logout-btn {
+  border-radius: .75rem;
+  border: 1px solid rgba(255,255,255,.5);
+  background: rgba(255,255,255,.12);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .4rem;
+  font-weight: 600;
+}
+
+.logout-btn:hover {
+  background: #fff;
+  color: #c62828;
+  border-color: #fff;
+}
+
+/* AREA KANAN (MAIN) */
+.app-main {
+  margin-left: 260px;              /* sama dengan width sidebar */
+  min-height: 100vh;
+  background: #f4f5f7;
+}
+
+/* TOPBAR */
+.topbar {
+  background: #ffffff;
+  padding: .7rem 1.5rem;
+  border-bottom: 1px solid #e5e7eb;
+  position: sticky;
+  top: 0;
+  z-index: 90;
+}
+
+/* konten */
+.app-main-content {
+  padding: 1rem 1.5rem 2rem;
+}
+
+/* kecilkan container default login/daftar supaya tidak ikut geser */
+body:not(.bg-light) .app-main-content {
+  margin-left: 0;
+}

@@ -1,0 +1,13 @@
+<?php
+$host = "localhost";
+$user = "root";
+$pass = "";
+$db   = "peminjaman_infokus";
+
+$conn = mysqli_connect($host, $user, $pass, $db);
+
+if (!$conn) {
+    die("Koneksi database gagal: " . mysqli_connect_error());
+}
+
+mysqli_set_charset($conn, "utf8");
